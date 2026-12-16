@@ -6238,7 +6238,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.tracopower.com/products/ten50wi.pdf"
+		(property "Datasheet" "https://www.tracopower.com/ten50wi-datasheet"
 			(at 0 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6623,7 +6623,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.tracopower.com/products/ten50wi.pdf"
+		(property "Datasheet" "https://www.tracopower.com/ten50wi-datasheet"
 			(at 0 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
