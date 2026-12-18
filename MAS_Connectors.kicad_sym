@@ -1793,8 +1793,10 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at -5.08 17.78 0)
+			(at 0 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1804,7 +1806,7 @@
 			)
 		)
 		(property "Value" "AS150UPB-M"
-			(at 5.08 17.78 0)
+			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1814,7 +1816,7 @@
 			)
 		)
 		(property "Footprint" "MAS_Package_nostd:AMASS_AS150UPB-M_Vertical"
-			(at 0 0 0)
+			(at 0 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1825,7 +1827,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b1be0ab2ae50d078e76daaab725285de.pdf"
-			(at 0 -27.94 0)
+			(at 0 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1870,19 +1872,8 @@
 			)
 		)
 		(symbol "AS150UPB-M_1_0"
-			(rectangle
-				(start 5.08 15.24)
-				(end -5.08 -12.7)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 			(pin passive line
-				(at -7.62 10.16 0)
+				(at 7.62 7.62 180)
 				(length 2.54)
 				(name "+"
 					(effects
@@ -1900,7 +1891,25 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 5.08 0)
+				(at 7.62 5.08 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
 				(length 2.54)
 				(name "Pin_3"
 					(effects
@@ -1918,7 +1927,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 2.54 0)
+				(at 7.62 -2.54 180)
 				(length 2.54)
 				(name "Pin_4"
 					(effects
@@ -1936,7 +1945,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 0 0)
+				(at 7.62 -5.08 180)
 				(length 2.54)
 				(name "Pin_5"
 					(effects
@@ -1954,7 +1963,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 -2.54 0)
+				(at 7.62 -7.62 180)
 				(length 2.54)
 				(name "Pin_6"
 					(effects
@@ -1971,22 +1980,17 @@
 					)
 				)
 			)
-			(pin passive line
-				(at -7.62 -7.62 0)
-				(length 2.54)
-				(name "-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+		)
+		(symbol "AS150UPB-M_1_1"
+			(rectangle
+				(start -5.08 10.16)
+				(end 5.08 -10.16)
+				(stroke
+					(width 0)
+					(type solid)
 				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(fill
+					(type background)
 				)
 			)
 		)
